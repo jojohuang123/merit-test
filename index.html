@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>优绩主义中毒测试</title>
+    <link rel="stylesheet" href="./styles.css?v=20260615-share-fix1" />
+  </head>
+  <body>
+    <main class="exam-shell" id="app">
+      <section class="paper" id="quizView" aria-live="polite">
+        <header class="exam-header">
+          <div class="answer-card-head">
+            <p class="kicker">东亚答题卡  ·  非标准化测试</p>
+            <h1>优绩主义中毒测试</h1>
+            <div class="candidate-form" aria-label="考生信息">
+              <div class="candidate-number">
+                <span>准考证号</span>
+                <div class="number-grid" aria-label="MERIT-404">
+                  <i>M</i><i>E</i><i>R</i><i>I</i><i>T</i><i>-</i><i>4</i><i>0</i><i>4</i>
+                </div>
+              </div>
+              <div class="form-row compact-form-row">
+                <span>考场号</span>
+                <b>404</b>
+                <span>座位号</span>
+                <b>内卷边缘</b>
+              </div>
+            </div>
+          </div>
+          <aside class="exam-notice" aria-label="注意事项">
+            <h2>注意事项</h2>
+            <ol>
+              <li>答题前，请确认本卷为本人真实第一反应，不得抄袭理想自我。</li>
+              <li>本卷共 <b id="totalCount">21</b> 题，单选作答，答完即可查看阅卷报告。</li>
+              <li>休息、普通、没用的快乐，均不构成本场考试违纪。</li>
+              <li>本次缺考学生将取消使用 2B 铅笔的资格。</li>
+            </ol>
+          </aside>
+        </header>
+
+        <section class="question-card">
+          <div class="question-meta">
+            <span id="questionNumber">第 1 题</span>
+            <span id="questionTag">单选题</span>
+          </div>
+          <p id="questionText" class="question-text"></p>
+          <div id="options" class="options"></div>
+        </section>
+
+        <footer class="quiz-footer">
+          <button class="ghost-button" id="prevBtn" type="button">上一题</button>
+          <div class="progress-wrap" aria-label="答题进度">
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span id="progressText"></span>
+          </div>
+          <button class="primary-button" id="nextBtn" type="button">下一题</button>
+        </footer>
+      </section>
+
+      <section class="paper result-paper hidden" id="resultView" aria-live="polite">
+        <header class="result-header">
+          <div>
+            <p class="kicker">阅卷报告</p>
+            <h1>优绩主义诊断报告</h1>
+            <p id="scoreComment" class="score-comment"></p>
+          </div>
+          <div class="score-stamp">
+            <span>中毒浓度</span>
+            <strong id="resultScore">0</strong>
+          </div>
+        </header>
+
+        <section class="result-hero">
+          <p class="label">确诊主症状</p>
+          <h2 id="resultType"></h2>
+          <p id="resultVerdict" class="verdict"></p>
+          <div class="companions" id="companions"></div>
+          <div id="achievementList" class="achievement-list hidden"></div>
+        </section>
+
+        <section class="result-grid">
+          <div class="radar-panel">
+            <div class="section-title">
+              <span>各科得分</span>
+              <small>1-5 分</small>
+            </div>
+            <div id="scorecardList" class="scorecard-list"></div>
+            <canvas id="radarCanvas" width="520" height="520"></canvas>
+          </div>
+        </section>
+
+        <section class="analysis-panel">
+          <div class="section-title">
+            <span>阅卷报告</span>
+          </div>
+          <div id="resultAnalysis" class="analysis-content"></div>
+        </section>
+
+        <footer class="result-actions">
+          <button class="ghost-button" id="restartBtn" type="button">重新答题</button>
+          <button class="primary-button" id="shareBtn" type="button">分享成绩单</button>
+        </footer>
+
+        <section class="share-output hidden" id="shareOutput">
+          <img id="shareImage" alt="优绩主义中毒测试分享图" />
+          <p class="share-tip">微信内请长按图片保存到相册；浏览器可点下方按钮保存。</p>
+          <a id="downloadLink" download="优绩主义中毒测试结果.png">保存图片</a>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js?v=20260615-share-fix1"></script>
+  </body>
+</html>
