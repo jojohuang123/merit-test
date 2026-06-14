@@ -559,6 +559,8 @@ const typeSignalMultipliers = {
   boss_coworker: 1.1,
   pain_honor: 1.1,
 };
+const typeSignalPotential = calculateTypeSignalPotential();
+const normalizedSignalScale = 2.2;
 
 const state = {
   index: 0,
@@ -653,7 +655,9 @@ function calculateResult() {
   const profileScores = typeProfiles
     .map((profile) => {
       const signal = optionSignals[profile.id] || { score: 0, strongHits: 0, dHits: 0 };
-      const signalScore = signal.score * (typeSignalMultipliers[profile.id] || 1);
+      const rawSignalScore = signal.score * (typeSignalMultipliers[profile.id] || 1);
+      const signalScore =
+        (rawSignalScore / Math.sqrt(typeSignalPotential[profile.id] || 1)) * normalizedSignalScale;
       const weightEntries = Object.entries(profile.weights);
       const totalWeight = weightEntries.reduce((sum, [, weight]) => sum + weight, 0);
       const weightedDimensionAverage =
@@ -665,7 +669,7 @@ function calculateResult() {
       return {
         ...profile,
         signalScore: roundOne(signalScore),
-        rawSignalScore: roundOne(signal.score),
+        rawSignalScore: roundOne(rawSignalScore),
         dimensionCorrection: roundOne(dimensionCorrection),
         matchScore,
         strongHits: signal.strongHits,
@@ -1291,6 +1295,21 @@ function buildTypeSignals(answers) {
   });
 
   return signals;
+}
+
+function calculateTypeSignalPotential() {
+  const potential = Object.fromEntries(typeProfiles.map((profile) => [profile.id, 0]));
+
+  Object.values(typeOptionSignals).forEach((optionSignals) => {
+    typeProfiles.forEach((profile) => {
+      const maxSignal = Object.values(optionSignals).reduce((max, signal) => {
+        return Math.max(max, signal[profile.id] || 0);
+      }, 0);
+      potential[profile.id] += maxSignal;
+    });
+  });
+
+  return potential;
 }
 
 function roundOne(value) {
