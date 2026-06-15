@@ -9,7 +9,7 @@ const questions = [
       "“TA 本科复旦、研究生北大，校招进了字节核心部门”",
       "“TA 是创二代，在做 AI 创业，刚融了一轮”",
     ],
-    optionScores: [0, 0, 2, 3],
+    optionScores: [0, 0, 3, 3],
   },
   {
     id: 2,
@@ -21,6 +21,7 @@ const questions = [
       "内心开始像阴沟里的老鼠：那我呢？",
       "这下真让他们装到了。等着，下次我也要装个大的",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 3,
@@ -32,6 +33,7 @@ const questions = [
       "忍不住看配速、距离，心里默默和别人比一下",
       "必须在所有朋友中游得第一名",
     ],
+    optionScores: [0, 1, 2, 3],
   },
   {
     id: 4,
@@ -43,6 +45,7 @@ const questions = [
       "一边骂老板同事毫无人性，一边还是忍不住回消息",
       "吃颗退烧药顶住继续干，别让我成了整个项目的卡点",
     ],
+    optionScores: [0, 1, 2, 3],
   },
   {
     id: 5,
@@ -54,6 +57,7 @@ const questions = [
       "突然觉得这个周末得有点没质量",
       "得安排点“像样”的活动，连放松都不能显得太普通",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 6,
@@ -65,6 +69,7 @@ const questions = [
       "内容还没发，先把熟人屏蔽一轮。",
       "很怕别人看到那样差劲的我，偷偷笑话我。",
     ],
+    optionScores: [0, 1, 2, 3],
   },
   {
     id: 7,
@@ -76,6 +81,7 @@ const questions = [
       "会觉得自己的假期好像少了点东西",
       "会突然觉得自己这趟像“低配版旅行”",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 8,
@@ -87,7 +93,7 @@ const questions = [
       "“你明显比很多同龄人高一个 level。”",
       "“你和那些拼命证明自己的人不一样，你很清醒、很洒脱。”",
     ],
-    optionScores: [0, 1, 2, 3],
+    optionScores: [0, 1, 3, 3],
   },
   {
     id: 9,
@@ -99,6 +105,7 @@ const questions = [
       "玩几天就慌了，开始收藏课程和干货",
       "会把旅行、体验和学习都排进去，必须是一段精彩的“高质量 Gap”",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 10,
@@ -110,6 +117,7 @@ const questions = [
       "会觉得有点可惜，明明当年也是年级前几",
       "暗暗松口气：幸好我没有活成这样",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 11,
@@ -121,6 +129,7 @@ const questions = [
       "会尽量客气，但心里不想和 TA 合作",
       "会很下头，受不了蠢人一点",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 12,
@@ -132,6 +141,7 @@ const questions = [
       "立马发，必须突出我很有趣、我很特别",
       "想想还是算了，这点生活边角料不值得单独占一个版面",
     ],
+    optionScores: [0, 1, 2, 2],
   },
   {
     id: 13,
@@ -143,6 +153,7 @@ const questions = [
       "会想：我的机会是不是说出去不够响",
       "明明喜欢自己的选择，但突然觉得它寒酸了",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 14,
@@ -166,6 +177,7 @@ const questions = [
       "会暗暗憋一口气，下次一定要做得比他们好",
       "感觉领导已经把我放到“能力不行”那一档",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 16,
@@ -177,6 +189,7 @@ const questions = [
       "会觉得自己这份更“来之不易”，应该被多看见一点",
       "凭什么？我都快熬出工伤了，最后却和 TA 算一样",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 17,
@@ -188,6 +201,7 @@ const questions = [
       "包装成“在准备下一阶段”，至少听起来还在推进",
       "故作轻松地说“玩呗，又不急”",
     ],
+    optionScores: [0, 0, 2, 2],
   },
   {
     id: 18,
@@ -199,6 +213,7 @@ const questions = [
       "一边改，一边回忆其他人当时有没有露出“原来 TA 就这水平”的表情",
       "默默难受了好久，觉得自己能力不行",
     ],
+    optionScores: [0, 1, 2, 3],
   },
   {
     id: 19,
@@ -210,7 +225,7 @@ const questions = [
       "既然走了主流赛道，我就要拿到一个足够好的结果证明自己",
       "我要在非标准赛道中赢得更漂亮，让人知道我不是没赢，而是根本不屑答那张旧试卷",
     ],
-    optionScores: [0, 0, 2, 3],
+    optionScores: [0, 0, 3, 3],
   },
   {
     id: 20,
@@ -222,6 +237,7 @@ const questions = [
       "这不算什么，xxx做得比我好多了",
       "别人越夸我越心虚，生怕他们很快发现我其实没那么好",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 21,
@@ -233,6 +249,7 @@ const questions = [
       "立刻复盘、找方法，希望尽快把这次低谷变成一次成长",
       "如果低落了这么久还没想通、没变好，会觉得自己连低谷都处理得很失败",
     ],
+    optionScores: [0, 0, 2, 3],
   },
 ];
 
@@ -262,6 +279,10 @@ const balancedOptionOrderPool = [
 ];
 const optionOrders = createShuffledOptionOrders(questions);
 const dimensionDisplayMode = "radar";
+const maxRawScore = questions.reduce((sum, question) => {
+  const scores = question.optionScores || defaultOptionOrder;
+  return sum + Math.max(...scores);
+}, 0);
 
 const dimensions = [
   {
@@ -645,7 +666,7 @@ function renderQuestion() {
 function calculateResult() {
   const values = state.answers.map((answer, index) => scoreForAnswer(questions[index], answer));
   const totalRaw = values.reduce((sum, value) => sum + value, 0);
-  const rawScore = Math.round((totalRaw / (questions.length * 3)) * 100);
+  const rawScore = Math.round((totalRaw / maxRawScore) * 100);
   const calibratedScore = calibrateScore(rawScore);
   let displayScore = addScoreTexture(calibratedScore, values, state.answers);
 
