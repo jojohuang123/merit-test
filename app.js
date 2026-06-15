@@ -46,13 +46,13 @@ const questions = [
   },
   {
     id: 5,
-    title: "挑电影",
-    text: "你想看一部无脑爽的爆米花电影，但那部“必看经典神作”还躺在片单里。你更可能：",
+    title: "周末也要有质量",
+    text: "忙了一周，到了周末，你本来只想放空。看到别人周边游、音乐节、做陶艺、探店，看起来精彩又松弛。你更像：",
     options: [
-      "爽就完事了",
-      "会先瞄一眼豆瓣，但是即使分低也会看",
-      "看那些评分高、多人推荐的，不会浪费时间",
-      "爆米花电影也能看，但必须分析出时代隐喻和文化症候",
+      "我躺着也算休息，周末又不用交作业",
+      "会有点羡慕，但还是按自己当下想做的来",
+      "突然觉得这个周末得有点没质量",
+      "得安排点“像样”的活动，连放松都不能显得太普通",
     ],
   },
   {
@@ -80,24 +80,24 @@ const questions = [
   {
     id: 8,
     title: "被夸奖",
-    text: "别人夸你，哪种更让你喜欢：",
+    text: "有人认真夸你，你心里最容易暗爽的是哪一句？",
     options: [
-      "“我很喜欢你，跟你待在一起很舒服。”",
-      "“你真的活出了不被定义的自由。”",
-      "“你真的很优秀，很有能力。”",
-      "“你明显比大多数同龄人高一个 level”",
+      "“跟你待着很舒服，你这个人很真诚。”",
+      "“你最近状态真的变好了，有在好好照顾自己。”",
+      "“你明显比很多同龄人高一个 level。”",
+      "“你和那些拼命证明自己的人不一样，你很清醒、很洒脱。”",
     ],
-    optionScores: [0, 0, 2, 3],
+    optionScores: [0, 1, 2, 3],
   },
   {
     id: 9,
-    title: "临时放空",
-    text: "你突然拥有了一个月假期。别人还在上班、写论文、准备考试。你更可能：",
+    title: "高质量 Gap",
+    text: "你突然拥有一个月完全属于自己的空档期。别人还在上班、准备面试，没有人停下来，你更像：",
     options: [
-      "太好了，肯定彻底拿来玩、彻底放松",
+      "太好了，肯定彻底放松",
       "先好好玩一阵，之后再说",
-      "玩几天就慌，开始收藏课程和证书攻略",
-      "当晚建好 Notion，争取把空白期做成高质量 Gap",
+      "玩几天就慌了，开始收藏课程和干货",
+      "会把旅行、体验和学习都排进去，必须是一段精彩的“高质量 Gap”",
     ],
   },
   {
@@ -181,35 +181,36 @@ const questions = [
   {
     id: 17,
     title: "简历空白",
-    text: "你有一段时间没实习、没项目、没考试、没产出，只是在调整状态。别人问你“最近在忙什么”，你会：",
+    text: "你有一段时间没实习、没项目、没产出，只是在调整状态。别人问你“最近在忙什么”，你会：",
     options: [
       "如实说最近在休息调整",
-      "说得轻描淡写一点，不想解释太多",
-      "包装成“在准备下一阶段”",
-      "很慌，感觉人生出现了一段无法解释的空白",
+      "简单说在休息，不想解释太多",
+      "包装成“在准备下一阶段”，至少听起来还在推进",
+      "故作轻松地说“玩呗，又不急”",
     ],
   },
   {
     id: 18,
     title: "被当众批评",
-    text: "开会时领导或老师当着所有人的面说你的方案“不够成熟”。你回去之后更可能：",
+    text: "开会时领导或老师当着所有人的面说你的方案“不够成熟”。你回去之后的念头是：",
     options: [
-      "改方案就好",
-      "会有点受伤，但睡一觉差不多能过去",
+      "根据问题来改方案就好",
+      "他们没有资格来说我",
       "一边改，一边回忆其他人当时有没有露出“原来 TA 就这水平”的表情",
-      "脑内循环三天，并发誓下次一定要让所有人闭嘴",
+      "默默难受了好久，觉得自己能力不行",
     ],
   },
   {
     id: 19,
-    title: "评奖落榜",
-    text: "评奖/保研/奖学金名单出来了，你没上，但你的舍友上了。你第一反应更像：",
+    title: "换赛道也要赢",
+    text: "身边的人都在拼考公、进大厂，也有人出国、创业、做自媒体。你更像：",
     options: [
-      "真心替 TA 开心，自己难受归难受",
-      "会有点尴尬，但知道这是两件事",
-      "宿舍空气突然稀薄，感觉自己莫名矮了一截",
-      "救命，好丢人，我在同一个房间里被公开处刑",
+      "每个人想要的不一样，没必要给这些选择排高低",
+      "我会选适合自己的路，不需要证明给谁看",
+      "既然走了主流赛道，我就要拿到一个足够好的结果证明自己",
+      "我要在非标准赛道中赢得更漂亮，让人知道我不是没赢，而是根本不屑答那张旧试卷",
     ],
+    optionScores: [0, 0, 2, 3],
   },
   {
     id: 20,
@@ -224,13 +225,13 @@ const questions = [
   },
   {
     id: 21,
-    title: "Offer 近况局",
-    text: "同学聚餐，大家聊起大厂offer、公务员上岸、名校保研和创业。只有你最近没什么结果，轮到你时：",
+    title: "低谷也要有产出",
+    text: "你最近状态不好，低落、迷茫，也暂时没想明白原因。你更像：",
     options: [
-      "直接说还没结果，没结果也不犯法",
-      "有点尴尬，但能简单带过去",
-      "说“最近在看几个方向”，听起来还在推进",
-      "聚餐前排练三版回答，自己的体面人设绝对不能掉线",
+      "先允许自己这样，不是每段情绪都必须马上被解决",
+      "会试着照顾自己，慢慢看看发生了什么",
+      "立刻复盘、找方法，希望尽快把这次低谷变成一次成长",
+      "如果低落了这么久还没想通、没变好，会觉得自己连低谷都处理得很失败",
     ],
   },
 ];
@@ -266,7 +267,7 @@ const dimensions = [
   {
     id: "evaluation",
     name: "评价依赖",
-    questions: [2, 3, 8, 15, 18, 19, 21],
+    questions: [2, 3, 8, 15, 18, 19],
   },
   {
     id: "proof",
@@ -276,17 +277,17 @@ const dimensions = [
   {
     id: "pressure",
     name: "自我压榨",
-    questions: [4, 9, 16, 17, 20],
+    questions: [4, 9, 16, 17, 20, 21],
   },
   {
     id: "elite",
     name: "精英滤镜",
-    questions: [1, 5, 10, 11, 13],
+    questions: [1, 10, 11, 13],
   },
   {
     id: "failure",
     name: "失败恐惧",
-    questions: [6, 15, 18, 19],
+    questions: [6, 15, 18],
   },
   {
     id: "pain",
@@ -305,7 +306,7 @@ const typeProfiles = [
     id: "resume_guard",
     name: "简历型人生保安",
     weights: { proof: 1, evaluation: 0.7, joy: 0.4 },
-    keyQuestions: [12, 17, 21],
+    keyQuestions: [12, 13, 17],
     verdict: "你的人生门口站着一个保安，专查这段经历有没有含金量。",
     analysis:
       "**卷面表现**\n\n你对“最近在干什么”“这个选择好不好讲”“这段经历能不能解释”格外敏感。生活一旦缺少成果、进展、标签或体面说法，就容易被你放进待包装区。普通日子本来可以直接过，到你这里要先想想能不能对外交代。\n\n**人生扣分点**\n\n核心扣分点：把人生当成一份随时可能被抽查的履历。\n你在意的不是有没有活过，而是这段活法能不能被整理成漂亮版本。空白、普通、没信息量，会被你误判成履历污点。",
@@ -341,7 +342,7 @@ const typeProfiles = [
     id: "rank_observer",
     name: "人生竞赛服焊死者",
     weights: { evaluation: 1, proof: 0.7, pressure: 0.4 },
-    keyQuestions: [2, 19, 21],
+    keyQuestions: [2, 3, 19],
     verdict: "别人更新近况，你的神经系统自动收取催缴单。",
     analysis:
       "**卷面表现**\n\n你很容易被同龄人的近况牵动。别人有进展、有结果、有好消息，你会迅速把目光转回自己：我在哪里，我是不是慢了，我是不是输了一截。外部动态在你这里经常自动变成内部排名。\n\n**人生扣分点**\n\n核心扣分点：把别人的进度识别成自己的扣分通知。\n你默认人生存在一张隐形榜单，所以别人的上升会被你感知成自己的贬值。久而久之，朋友圈都能被你刷成东亚人生实时成绩公示栏。",
@@ -368,7 +369,7 @@ const typeProfiles = [
     id: "self_pua",
     name: "自我 PUA 永动机",
     weights: { evaluation: 1, proof: 0.7, pressure: 0.4 },
-    keyQuestions: [8, 18, 20],
+    keyQuestions: [8, 18, 20, 21],
     verdict: "别人还没否定你，你已经先替别人把自己否定完了。",
     analysis:
       "**卷面表现**\n\n你很难真正接住认可。别人觉得你不错，你会自动补充不足；事情已经完成，你会马上看见缺口；外界给了正反馈，你的内部审计系统立刻上线。\n\n**人生扣分点**\n\n核心扣分点：把“还不够好”设成默认答案。\n你的自我要求不是偶尔严格，而是持续开机。认可进来之后，系统第一反应不是接收，而是查漏、降温、反证、继续优化。",
@@ -395,7 +396,7 @@ const typeProfiles = [
     id: "ordinary_refugee",
     name: "无光环焦虑症",
     weights: { elite: 1, proof: 0.7, joy: 0.4 },
-    keyQuestions: [10, 12, 13, 21],
+    keyQuestions: [10, 12, 13, 17],
     verdict: "你怕的不是普通，是没了光环之后不知道自己还剩什么。",
     analysis:
       "**卷面表现**\n\n你怕的不是普通本身，而是普通到没有可识别标签。近况不够漂亮，选择不够响亮，生活不够有信息量，都会让你隐隐心虚。你很需要某种别人一眼能看懂的“还不错”。\n\n**人生扣分点**\n\n核心扣分点：把光环当成安全感来源。\n没有标签、进展、成果、背书，就容易觉得自己显得寒酸。你的人生不是没人过，而是经常被你拿去做对外展示效果评估。",
@@ -408,6 +409,15 @@ const typeProfiles = [
     verdict: "老板还没催，你已经先替老板催自己了。",
     analysis:
       "**卷面表现**\n\n你对“别掉链子”“别拖累别人”“要有用”这类要求高度敏感。身体不舒服、任务失败、评价一般时，你第一反应往往不是保护自己，而是检查自己哪里还不够能扛。\n\n**人生扣分点**\n\n核心扣分点：把持续交付当成存在资格。\n你太习惯把自己放在任务后面。系统甚至不用亲自压榨你，你会自动把自己拆成进度、责任、风险和优化项。老板看了都想给你再排一个需求。",
+  },
+  {
+    id: "nonstandard_top",
+    name: "非标人生优等生",
+    weights: { joy: 1, pressure: 0.7, proof: 0.5 },
+    keyQuestions: [5, 8, 9, 17, 19, 21],
+    verdict: "你拒绝了标准答案，然后编写了一份更难的考卷。",
+    analysis:
+      "**卷面表现**\n\n你已经学会拒绝传统答题卡，却偷偷给自己印了一张更高级的新卷子。过去考学历、工作和收入，现在考主体性、边界感、生命力、生活质感和情绪稳定。你不想显得很卷，也不允许自己活得狼狈、无聊、低效或者毫无成长。\n\n**人生扣分点**\n\n核心扣分点：把反优绩主义也做成了优绩主义。\n真正的松弛不是把松弛做对。它允许你偶尔紧绷、嫉妒、俗气、失败、躺平，也允许一段低谷没有立刻长出意义。当自由必须被证明，松弛必须被经营，疗愈必须按期交付时，你没有真正离开优绩主义，只是进入了它的高级班。",
   },
 ];
 
@@ -473,9 +483,8 @@ const typeOptionSignals = {
     3: { boss_coworker: SIGNAL.STRONG, pain_honor: SIGNAL.SIDE, self_pua: SIGNAL.HINT },
   },
   5: {
-    1: { joy_court: SIGNAL.HINT },
-    2: { value_collector: SIGNAL.MAIN, elite_grave: SIGNAL.HINT },
-    3: { value_collector: SIGNAL.STRONG, joy_court: SIGNAL.HINT },
+    2: { value_collector: SIGNAL.MAIN, nonstandard_top: SIGNAL.SIDE },
+    3: { nonstandard_top: SIGNAL.STRONG, value_collector: SIGNAL.SIDE, joy_court: SIGNAL.HINT },
   },
   6: {
     1: { failure_sentence: SIGNAL.HINT },
@@ -488,12 +497,13 @@ const typeOptionSignals = {
     3: { value_collector: SIGNAL.STRONG, ordinary_refugee: SIGNAL.SIDE },
   },
   8: {
+    1: { nonstandard_top: SIGNAL.TINY },
     2: { self_pua: SIGNAL.MAIN, good_student: SIGNAL.SIDE },
-    3: { rank_observer: SIGNAL.SIDE, self_pua: SIGNAL.MAIN, good_student: SIGNAL.HINT },
+    3: { nonstandard_top: SIGNAL.STRONG, rank_observer: SIGNAL.HINT, self_pua: SIGNAL.SIDE },
   },
   9: {
     2: { okr_slave: SIGNAL.MAIN, joy_court: SIGNAL.SIDE },
-    3: { okr_slave: SIGNAL.STRONG, rank_observer: SIGNAL.HINT },
+    3: { nonstandard_top: SIGNAL.STRONG, okr_slave: SIGNAL.MAIN, joy_court: SIGNAL.SIDE },
   },
   10: {
     2: { elite_grave: SIGNAL.MAIN, ordinary_refugee: SIGNAL.SIDE },
@@ -528,17 +538,15 @@ const typeOptionSignals = {
   },
   17: {
     2: { resume_guard: SIGNAL.MAIN, okr_slave: SIGNAL.SIDE },
-    3: { resume_guard: SIGNAL.STRONG, okr_slave: SIGNAL.SIDE, ordinary_refugee: SIGNAL.HINT },
+    3: { nonstandard_top: SIGNAL.MAIN, resume_guard: SIGNAL.SIDE, ordinary_refugee: SIGNAL.HINT },
   },
   18: {
-    1: { failure_sentence: SIGNAL.TINY },
     2: { failure_sentence: SIGNAL.MAIN, self_pua: SIGNAL.SIDE },
-    3: { good_student: SIGNAL.MAIN, failure_sentence: SIGNAL.SIDE, self_pua: SIGNAL.SIDE },
+    3: { failure_sentence: SIGNAL.STRONG, self_pua: SIGNAL.MAIN },
   },
   19: {
-    1: { rank_observer: SIGNAL.TINY },
     2: { rank_observer: SIGNAL.MAIN, good_student: SIGNAL.SIDE },
-    3: { good_student: SIGNAL.STRONG, failure_sentence: SIGNAL.SIDE, rank_observer: SIGNAL.SIDE },
+    3: { nonstandard_top: SIGNAL.STRONG, rank_observer: SIGNAL.SIDE, value_collector: SIGNAL.HINT },
   },
   20: {
     1: { self_pua: SIGNAL.TINY },
@@ -546,9 +554,8 @@ const typeOptionSignals = {
     3: { self_pua: SIGNAL.STRONG, boss_coworker: SIGNAL.HINT, failure_sentence: SIGNAL.HINT },
   },
   21: {
-    1: { rank_observer: SIGNAL.TINY },
-    2: { resume_guard: SIGNAL.MAIN, rank_observer: SIGNAL.SIDE, ordinary_refugee: SIGNAL.HINT },
-    3: { rank_observer: SIGNAL.MAIN, good_student: SIGNAL.MAIN, resume_guard: SIGNAL.SIDE, failure_sentence: SIGNAL.HINT },
+    2: { joy_court: SIGNAL.MAIN, okr_slave: SIGNAL.SIDE, self_pua: SIGNAL.HINT },
+    3: { joy_court: SIGNAL.STRONG, self_pua: SIGNAL.MAIN, nonstandard_top: SIGNAL.SIDE },
   },
 };
 
@@ -558,6 +565,8 @@ const typeSignalMultipliers = {
   joy_court: 1.15,
   boss_coworker: 1.1,
   pain_honor: 1.1,
+  ordinary_refugee: 1.15,
+  nonstandard_top: 1.15,
 };
 const typeSignalPotential = calculateTypeSignalPotential();
 const normalizedSignalScale = 2.2;
@@ -637,7 +646,8 @@ function calculateResult() {
   const values = state.answers.map((answer, index) => scoreForAnswer(questions[index], answer));
   const totalRaw = values.reduce((sum, value) => sum + value, 0);
   const rawScore = Math.round((totalRaw / (questions.length * 3)) * 100);
-  const displayScore = calibrateScore(rawScore);
+  const calibratedScore = calibrateScore(rawScore);
+  let displayScore = addScoreTexture(calibratedScore, values, state.answers);
 
   const dimensionScores = dimensions.map((dimension) => {
     const rawValues = dimension.questions.map((id) => values[id - 1]);
@@ -685,6 +695,8 @@ function calculateResult() {
       );
     });
 
+  displayScore = applyFocusedTypeScore(displayScore, profileScores);
+
   let mainType = profileScores[0];
   let companions = profileScores.slice(1, 3);
   let isSpecial = false;
@@ -718,6 +730,13 @@ function calculateResult() {
     isSpecial,
     achievements,
   };
+}
+
+function applyFocusedTypeScore(score, profileScores) {
+  const nonstandardProfile = profileScores.find((profile) => profile.id === "nonstandard_top");
+  if (!nonstandardProfile || nonstandardProfile.rawSignalScore < 6) return score;
+  const focusedScore = 35 + Math.round((nonstandardProfile.rawSignalScore - 6) * 4.5);
+  return Math.max(score, Math.min(62, focusedScore));
 }
 
 function renderResult() {
@@ -1345,6 +1364,18 @@ function calibrateScore(rawScore) {
   if (rawScore <= 50) return Math.round(23 + (rawScore - 20) * 1.45);
   if (rawScore <= 80) return Math.round(67 + (rawScore - 50) * 0.86);
   return Math.min(100, Math.round(93 + (rawScore - 80) * 0.35));
+}
+
+function addScoreTexture(score, values, answers) {
+  const signature = answers.reduce((hash, answer, index) => {
+    return (hash * 31 + (answer + 1) * (index + 7) + values[index] * (index + 3)) % 9973;
+  }, 17);
+  const jitter = (signature % 5) - 2;
+  const texturedScore = score + jitter;
+
+  if (score < 35) return Math.max(0, Math.min(34, texturedScore));
+  if (score >= 88) return Math.max(88, Math.min(100, texturedScore));
+  return Math.max(35, Math.min(87, texturedScore));
 }
 
 function scoreForAnswer(question, answer) {
